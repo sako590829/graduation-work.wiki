@@ -12,6 +12,9 @@ Welcome to the graduation-work wiki!
 　　
 
 (デプロイ用のツール選定など)
+・pythonenywhere<br>
+・yappli<br>
+
 
 
 ### 用語定義*
@@ -70,15 +73,8 @@ Welcome to the graduation-work wiki!
 ![98D1B2AB-B61B-4D60-A0FE-26091735FAF6_1_201_a](https://github.com/sako590829/graduation-work/assets/129248663/6913b6a5-00fe-4593-9e9f-67776af4417c)
 
 ### 情報・データ
-
-(サンプルデータの作成)
-
-### データフロー
-
-## 非機能要件
-
-### 互換性
-
+https://naomichi.work/2020/02/09/2020-02-09-010155/<br>
+https://qiita.com/gaku_ta/items/7c49815473ccd84471ed<br>
 
 ### スケジュール*
 
@@ -90,4 +86,3 @@ Welcome to the graduation-work wiki!
 | 2023年06月26日まで | 再度テスト |<br>
 | 2023年06月28日まで | 開発完了およびデプロイ |<br>
 
-### 予算
