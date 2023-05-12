@@ -66,7 +66,8 @@ Welcome to the graduation-work wiki!
 
 
 ### 画面*
-　　システム画面のイメージです。各TABの役割を説明しています。
+　　
+
 
 
 ### 情報・データ
