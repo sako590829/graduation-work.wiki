@@ -67,8 +67,7 @@ Welcome to the graduation-work wiki!
 
 ### 画面*
 　　
-
-
+![98D1B2AB-B61B-4D60-A0FE-26091735FAF6_1_201_a](https://github.com/sako590829/graduation-work/assets/129248663/6913b6a5-00fe-4593-9e9f-67776af4417c)
 
 ### 情報・データ
 
