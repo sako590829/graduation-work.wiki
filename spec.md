@@ -9,7 +9,6 @@
 
 アプリ画面＊
 
-![43C41E97-EA4B-4191-96A7-D70B84716C63_1_201_a](https://github.com/sako590829/graduation-work/assets/129248663/cc27b140-9e27-44cd-a592-8f70d6560334)
 
 画面変移図＊
 ![307F8E4F-5FDE-4A8D-AFC6-DE9994B6682B_1_201_a](https://github.com/sako590829/graduation-work/assets/129248663/25f3fa40-e50c-4b83-a8eb-89d3aa4d1e08)
